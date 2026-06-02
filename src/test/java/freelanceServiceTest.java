@@ -11,10 +11,10 @@ public class freelanceServiceTest {
 
     @ParameterizedTest
     //@CsvSource({
-        //    "3, 10000, 3000, 20000",
-         //   "2,100000, 60000, 150000"
-   // })
-    @CsvFileSource(files ="src/test/resources/bonus.csv")
+    //    "3, 10000, 3000, 20000",
+    //   "2,100000, 60000, 150000"
+    // })
+    @CsvFileSource(files = "src/test/resources/bonus.csv")
     public void freelanceService(
             int expected,
             int income,
