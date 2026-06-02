@@ -1,13 +1,11 @@
 
 
 import org.junit.jupiter.api.Assertions;
-import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvFileSource;
-import org.junit.jupiter.params.provider.CsvSource;
-import ru.netology.freelanceCalculator.services.freelanceService;
+import ru.netology.freelanceCalculator.services.FreelanceService;
 
-public class freelanceServiceTest {
+public class FreelanceServiceTest {
 
     @ParameterizedTest
     //@CsvSource({
@@ -21,7 +19,7 @@ public class freelanceServiceTest {
             int expenses,
             int threshold
     ) {
-        freelanceService service = new freelanceService();
+        FreelanceService service = new FreelanceService();
 
         // int expected = 3;
 

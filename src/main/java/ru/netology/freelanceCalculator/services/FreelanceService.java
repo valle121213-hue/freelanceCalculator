@@ -1,6 +1,6 @@
 package ru.netology.freelanceCalculator.services;
 
-public class freelanceService {
+public class FreelanceService {
 
     public int calculate(int income, int expenses, int threshold) {
         int money = 0;
